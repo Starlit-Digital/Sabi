@@ -1,6 +1,6 @@
 # Sabi
 
-[Sabi](https://sltd.ca/sabi/) is a free, installable Tagalog phraseboard with 60 practical questions across five groups. Tap a short English label to hear the full question in Tagalog. Once the app has finished its initial download, it can work offline.
+[Sabi](https://sltd.ca/sabi/) is a free, installable Tagalog phraseboard with 60 practical questions across five groups. Tap a short English label to hear the full question in Tagalog. The compact screen opens directly to the phrase buttons. Once the app has finished its initial download, it can work offline.
 
 ## Get Sabi
 
@@ -14,6 +14,14 @@
 4. Wait for **Ready to use offline**.
 
 The ZIP includes the app, all 60 recordings, icons, offline functionality and licenses. No PHP, database, API key or speech subscription is required.
+
+### Install Sabi on your device
+
+- On iPhone or iPad, open Sabi in Safari, tap Share and choose Add to Home Screen.
+- On Android or desktop Chromium browsers, use Install Sabi at the bottom when available, or the browser's Install app option.
+- On macOS Safari, choose File, then Add to Dock.
+
+The installation control is hidden in standalone mode. The app opens directly to the 60 buttons, and its offline download message disappears when ready.
 
 ### 2. Clone or download the source
 

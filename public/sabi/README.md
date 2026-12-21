@@ -14,6 +14,6 @@ The question source is questions.json, including five groups and short labels. W
 
 Local preview: from the repository root, run `php -S 127.0.0.1:8731 -t public` and open http://127.0.0.1:8731/sabi/. Test offline via browser developer tools after the readiness message appears.
 
-For an updated question release, regenerate the versioned offline page with `php public/sabi/index.php > public/sabi/app-v7.html` (change the version for the next release), then copy it to index.html for static hosting. The service worker downloads this versioned document before activating, so an existing installation cannot accidentally cache a previous release's page during an update.
+For an updated question release, regenerate the versioned offline page with `php public/sabi/index.php > public/sabi/app-v8.html` (change the version for the next release), then copy it to index.html for static hosting. The service worker downloads this versioned document before activating, so an existing installation cannot accidentally cache a previous release's page during an update.
 
-Group headings appear as narrow vertical strips on the left of each three-column grid.
+Group headings appear as narrow vertical strips on the left of each three-column grid. The compact screen has no page title, navigation bar or decorative speaker icons. The browser can show an installation control below the phrases; standalone mode hides it.

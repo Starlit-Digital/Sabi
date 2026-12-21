@@ -1,9 +1,9 @@
 const ROOT = new URL('./', self.location.href);
 const CACHE_PREFIX = 'sabi-questions-' + ROOT.pathname + '-';
-const CACHE = CACHE_PREFIX + 'v7';
-const PAGE = new URL('app-v7.html', ROOT).href;
+const CACHE = CACHE_PREFIX + 'v8';
+const PAGE = new URL('app-v8.html', ROOT).href;
 const SHELL = [
-  'app-v7.html', 'sabi.css?v=7', 'sabi.js?v=7', 'manifest.webmanifest',
+  'app-v8.html', 'sabi.css?v=8', 'sabi.js?v=8', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
   'icons/maskable-512.png', 'icons/apple-touch-icon.png'
 ];
