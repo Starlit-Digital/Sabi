@@ -1,13 +1,14 @@
-const CACHE = 'sabi-questions-v6';
 const ROOT = new URL('./', self.location.href);
-const PAGE = new URL('app-v6.html', ROOT).href;
+const CACHE_PREFIX = 'sabi-questions-' + ROOT.pathname + '-';
+const CACHE = CACHE_PREFIX + 'v7';
+const PAGE = new URL('app-v7.html', ROOT).href;
 const SHELL = [
-  'app-v6.html', 'sabi.css?v=6', 'sabi.js?v=5', 'manifest.webmanifest',
+  'app-v7.html', 'sabi.css?v=7', 'sabi.js?v=7', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
   'icons/maskable-512.png', 'icons/apple-touch-icon.png'
 ];
 const CLIPS = Array.from({ length: 60 }, (_, i) =>
-  'audio/' + String(i + 1).padStart(2, '0') + '.wav');
+  'audio/' + String(i + 1).padStart(2, '0') + '.wav?v=7');
 const ASSETS = [...SHELL, ...CLIPS].map(path => new URL(path, ROOT).href);
 
 self.addEventListener('install', event => {
@@ -26,7 +27,8 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     await Promise.all((await caches.keys())
-      .filter(name => name.startsWith('sabi-questions-') && name !== CACHE)
+      .filter(name => name !== CACHE && (name.startsWith(CACHE_PREFIX) ||
+        (ROOT.pathname === '/sabi/' && /^sabi-questions-v\d+$/.test(name))))
       .map(name => caches.delete(name)));
     await self.clients.claim();
   })());
@@ -62,7 +64,7 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET' || url.origin !== ROOT.origin ||
       !url.pathname.startsWith(ROOT.pathname)) return;
   const key = request.mode === 'navigate' &&
-    (url.pathname === ROOT.pathname || url.pathname === ROOT.pathname + 'index.php')
+    (url.pathname === ROOT.pathname || url.pathname === ROOT.pathname + 'index.php' || url.pathname === ROOT.pathname + 'index.html')
     ? PAGE : url.href;
   if (!ASSETS.includes(key)) return;
   event.respondWith((async () => {

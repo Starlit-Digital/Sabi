@@ -11,8 +11,8 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="stylesheet" href="sabi.css?v=6">
-<script defer src="sabi.js?v=5"></script>
+<link rel="stylesheet" href="sabi.css?v=7">
+<script defer src="sabi.js?v=7"></script>
 </head>
 <body>
 <main>
@@ -37,12 +37,13 @@ function escapeSabi(string $value): string {
     <h2 id="group-<?= escapeSabi($items[0]['id']) ?>"><?= escapeSabi($group) ?></h2>
     <div class="phrases">
     <?php foreach ($items as $question): ?>
-        <button type="button" data-audio="audio/<?= escapeSabi($question['id']) ?>.wav" aria-pressed="false" aria-label="<?= escapeSabi($question['label'] . ' — ' . $question['english']) ?>" title="<?= escapeSabi($question['english']) ?>"><span aria-hidden="true">◖))</span><span><?= escapeSabi($question['label']) ?></span></button>
+        <button type="button" data-audio="audio/<?= escapeSabi($question['id']) ?>.wav?v=7" aria-pressed="false" aria-label="<?= escapeSabi($question['label'] . ' — ' . $question['english']) ?>" title="<?= escapeSabi($question['english']) ?>"><span aria-hidden="true">◖))</span><span><?= escapeSabi($question['label']) ?></span></button>
     <?php endforeach; ?>
     </div>
 </section>
 <?php endforeach; ?>
 <p class="status" role="status"></p>
+<p class="credits">Synthetic speech generated with VoxCPM2.</p>
 </main>
 </body>
 </html>

@@ -1,21 +1,54 @@
 # Sabi
 
-Sabi is an installable progressive web app for speaking 60 practical beginner questions in Tagalog. It opens directly to five groups of twelve buttons, uses short English labels, and plays the full question when tapped.
+[Sabi](https://sltd.ca/sabi/) is a free, installable Tagalog phraseboard with 60 practical questions across five groups. Tap a short English label to hear the full question in Tagalog. Once the app has finished its initial download, it can work offline.
 
-**Live app:** https://sltd.ca/sabi/
+## Get Sabi
 
-## Run locally
+### 1. Download and host the website (easiest)
 
-With PHP installed, run from the repository root:
+[Download the ready-to-upload ZIP](https://github.com/Starlit-Digital/Sabi/releases/latest/download/sabi-website.zip).
+
+1. Extract the ZIP.
+2. Upload the `sabi` folder to your website.
+3. Visit the folder's URL over HTTPS.
+4. Wait for **Ready to use offline**.
+
+The ZIP includes the app, all 60 recordings, icons, offline functionality and licenses. No PHP, database, API key or speech subscription is required.
+
+### 2. Clone or download the source
 
 ```sh
-php -S 127.0.0.1:8731 -t public
+git clone https://github.com/Starlit-Digital/Sabi.git
+cd Sabi
 ```
 
-Open http://127.0.0.1:8731/sabi/. Wait for “Ready to use offline” before disconnecting. All 60 questions and their audio are cached for offline use.
+Copy `public/sabi/` into your website, or edit its HTML, CSS, JavaScript and question catalog. The app can be served at any directory path on an HTTPS host.
 
-## Source
+To preview it on your computer using Python:
 
-The deployable app is in `public/sabi/`. It uses PHP to render the question catalog and standard HTML, CSS and JavaScript for the interface and service worker. See the [app documentation](public/sabi/README.md) for the release workflow.
+```sh
+python3 -m http.server 8733 --directory public
+```
 
-The included speech is synthetic preview audio, generated with the Filipino Blessica voice. The translations, pronunciation and recording rights require review before further distribution. The icon follows Starlight Digital's Community Central icon family.
+Open http://localhost:8733/sabi/. PHP is optional and is used only to regenerate the HTML from the question catalog.
+
+### 3. Generate your own recordings (optional)
+
+The included audio was produced locally with the Apache 2.0 licensed VoxCPM2 model. You can use the existing recordings as supplied, replace them with your own, or generate an entirely new set on an Apple Silicon Mac.
+
+```sh
+python3.13 -m venv .venv-audio
+source .venv-audio/bin/activate
+python -m pip install -r scripts/requirements-audio.txt
+python scripts/generate_audio.py
+```
+
+The first run downloads the speech model. After that, generation runs locally. See [audio licensing and regeneration](docs/AUDIO-LICENSING.md) for details, including other platforms and how to release updated recordings.
+
+## License
+
+- [MIT License](LICENSE) for the Sabi software.
+- [Audio permission](AUDIO-PERMISSION.md) for the current synthetic recordings, including hosting and redistribution with Sabi on personal or commercial websites.
+- [Audio provenance](public/sabi/audio/provenance.json) identifies the model and hashes of the included WAVs.
+
+The speech uses an artificial voice from [VoxCPM2](https://github.com/OpenBMB/VoxCPM). No reference voice was used. Translation and pronunciation should receive fluent-speaker review.

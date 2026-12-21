@@ -1,0 +1,433 @@
+{
+  "generator": "scripts/generate_audio.py",
+  "model": "mlx-community/VoxCPM2-4bit",
+  "model_revision": "dc9e5c187858da5f4a13dc4c247e297339216381",
+  "upstream_model": "openbmb/VoxCPM2",
+  "model_license": "Apache-2.0",
+  "engine": "mlx-audio",
+  "engine_version": "0.6.5",
+  "synthetic_voice_description": "A clear, friendly adult Filipino woman speaking natural Tagalog at a moderate pace",
+  "seed": 42,
+  "recordings": [
+    {
+      "id": "01",
+      "tagalog": "Nasaan po ang banyo?",
+      "file": "01.wav",
+      "sha256": "602d6147222f01eb7d44c5f8b448ca549b76586e3a266fe5dda4db01c029100e",
+      "seed": 42
+    },
+    {
+      "id": "02",
+      "tagalog": "Nasaan po ang pinakamalapit na restawran?",
+      "file": "02.wav",
+      "sha256": "0d667d77863694b2d85f7fdfbd8e500c6df15d7a875418253747c9eced4aae17",
+      "seed": 42
+    },
+    {
+      "id": "04",
+      "tagalog": "Nasaan po ang lugar na ito?",
+      "file": "04.wav",
+      "sha256": "86af1e20831ec04fbbc9e36d286601f7fc12179ca5970db22f16030bdb541971",
+      "seed": 42
+    },
+    {
+      "id": "05",
+      "tagalog": "Paano po ako makakapunta roon?",
+      "file": "05.wav",
+      "sha256": "bc7ca2adc609cbd540b75873a78ac89c22ade56031e50b5edebe575054a2bf79",
+      "seed": 42
+    },
+    {
+      "id": "16",
+      "tagalog": "Nasaan po ang pinakamalapit na ATM?",
+      "file": "16.wav",
+      "sha256": "a1c09d09440a07443fce3cdbe3a7db2d0e43db08245d41eee3223b079bfb3188",
+      "seed": 42
+    },
+    {
+      "id": "17",
+      "tagalog": "Gaano po ito kalayo?",
+      "file": "17.wav",
+      "sha256": "f663784137854a1bfa0f998e73d750570f361029eb18f4e20648668ff6461491",
+      "seed": 42
+    },
+    {
+      "id": "18",
+      "tagalog": "Saan po ako dapat dumaan?",
+      "file": "18.wav",
+      "sha256": "44815ac460c6156ce794e4a82c942c82fe9811fafdae5cbe6861f2cbb7fc9691",
+      "seed": 42
+    },
+    {
+      "id": "19",
+      "tagalog": "Pwede po ba ninyong ituro sa akin sa mapa?",
+      "file": "19.wav",
+      "sha256": "0145a46f9b255082d4ee65c8276ad8080805c5a7ace6d766f29e997ad6072e30",
+      "seed": 42
+    },
+    {
+      "id": "31",
+      "tagalog": "Nasaan po ang pasukan?",
+      "file": "31.wav",
+      "sha256": "83c476e7dcc1381068632c63cac5a64e4b0ac9d5bf82359851be23e505dc9d36",
+      "seed": 42
+    },
+    {
+      "id": "32",
+      "tagalog": "Nasaan po ang pinakamalapit na hotel?",
+      "file": "32.wav",
+      "sha256": "c9e99816223217d691659131a03864894ebd901021f6b3421648b2010869a51a",
+      "seed": 42
+    },
+    {
+      "id": "51",
+      "tagalog": "Nasaan po ang labasan?",
+      "file": "51.wav",
+      "sha256": "782e0533933a9d91ff30f34a3a2b1014d5f44a21f4ec03e6cf6a8f6646551fbb",
+      "seed": 42
+    },
+    {
+      "id": "52",
+      "tagalog": "Ano po ang malapit na palatandaan?",
+      "file": "52.wav",
+      "sha256": "6f134f968b625b3a77c05f22b7d7738e2112d46f7be370be8a5aeb52b24ad99f",
+      "seed": 42
+    },
+    {
+      "id": "03",
+      "tagalog": "Saan po ako makakakuha ng taksi?",
+      "file": "03.wav",
+      "sha256": "854186f91317a73e25d12c8301f2babab7c775123831f2b049713980e740bbf4",
+      "seed": 42
+    },
+    {
+      "id": "13",
+      "tagalog": "Magkano po ang pamasahe?",
+      "file": "13.wav",
+      "sha256": "e8b6f346325c62b74221042c97e445b1ccb23fef7e0bca4a65bf4c714fa1ced0",
+      "seed": 42
+    },
+    {
+      "id": "14",
+      "tagalog": "Bakante po ba ang upuang ito?",
+      "file": "14.wav",
+      "sha256": "18a847820613b17d43ede40f2e05dd2920c7220a8ef369f401e33b70186e1967",
+      "seed": 42
+    },
+    {
+      "id": "15",
+      "tagalog": "Nasaan po ang hintayan ng bus?",
+      "file": "15.wav",
+      "sha256": "4620f4a9239c89ab8f2fb004114399679a79f8dbfe899d6b7c7e6f6c4d9b45a0",
+      "seed": 42
+    },
+    {
+      "id": "20",
+      "tagalog": "Pwede po bang huminto dito?",
+      "file": "20.wav",
+      "sha256": "9d3fb259bd46b3f6157d72291c75a74e12f91962e243dbd04aae959c16b6fa89",
+      "seed": 42
+    },
+    {
+      "id": "33",
+      "tagalog": "Paano po ako makakapunta sa paliparan?",
+      "file": "33.wav",
+      "sha256": "7f318d8bef7d72f4c342f14719eee5e7f248c27d5a69b32f873731a54c4c30a5",
+      "seed": 42
+    },
+    {
+      "id": "34",
+      "tagalog": "Nasaan po ang terminal?",
+      "file": "34.wav",
+      "sha256": "96ca4c10a23cbcf0eac3f07d842068bfe1eb5439c61c661fff5aef3567c94972",
+      "seed": 42
+    },
+    {
+      "id": "35",
+      "tagalog": "Kailan po aalis ang susunod na bus?",
+      "file": "35.wav",
+      "sha256": "05dcb20a20735b9d20b0ec473761b1907267197d40ad42f706ec4e005f6c0885",
+      "seed": 42
+    },
+    {
+      "id": "36",
+      "tagalog": "Dadaan po ba ito sa pupuntahan ko?",
+      "file": "36.wav",
+      "sha256": "fea6005d61b8faf9cfd301eebd2089adddd2e3307149cf91b4cc47bcd4037a6d",
+      "seed": 42
+    },
+    {
+      "id": "37",
+      "tagalog": "Gaano po katagal ang biyahe?",
+      "file": "37.wav",
+      "sha256": "10089813e5bd1923387f421398c8c667bf106d52d471354427df49e59dac43b1",
+      "seed": 42
+    },
+    {
+      "id": "53",
+      "tagalog": "Nasaan po ang istasyon ng tren?",
+      "file": "53.wav",
+      "sha256": "f50d68c48e49cdd24017083b2803274f81f17db73e43d13d39e3e3c114aed4dc",
+      "seed": 42
+    },
+    {
+      "id": "54",
+      "tagalog": "Saan po ako makakabili ng tiket?",
+      "file": "54.wav",
+      "sha256": "b28b4ffe0151480d5eef0f9f3f873c0161aea6fe049115c29e3ecb79f71a16e6",
+      "seed": 42
+    },
+    {
+      "id": "21",
+      "tagalog": "Ano po ang mairerekomenda ninyo?",
+      "file": "21.wav",
+      "sha256": "0fdc963662be73d75abfbb90bae287d8a7b336dc8642247b2f221a7324afd346",
+      "seed": 42
+    },
+    {
+      "id": "22",
+      "tagalog": "Pwede ko po bang makita ang menu?",
+      "file": "22.wav",
+      "sha256": "8a8b01c54b80cb4d8ffe842f97c0139a59f599447fde6d980c2fa6d24d832218",
+      "seed": 42
+    },
+    {
+      "id": "23",
+      "tagalog": "Maanghang po ba ito?",
+      "file": "23.wav",
+      "sha256": "354158ea43872150da5786dc5d06a7f76fac8a2f2b4a34888a15b3eb95c79dfa",
+      "seed": 42
+    },
+    {
+      "id": "24",
+      "tagalog": "Pwede po bang humingi ng tubig?",
+      "file": "24.wav",
+      "sha256": "716a526d1588896f230de9779ee183f957a458628f62fd388a4f406a028bc0f7",
+      "seed": 42
+    },
+    {
+      "id": "25",
+      "tagalog": "Pwede po bang humingi ng bill?",
+      "file": "25.wav",
+      "sha256": "7424e0fab4f5b6e6b8c491c28f7865009e54ce45141f80893baca62486418b7e",
+      "seed": 42
+    },
+    {
+      "id": "38",
+      "tagalog": "May pagkain po ba kayo na walang karne o isda?",
+      "file": "38.wav",
+      "sha256": "581efcb4a9c76758055bbf64207b099ca92b4b32915cd49c993c0f2acbe75a1f",
+      "seed": 42
+    },
+    {
+      "id": "39",
+      "tagalog": "Pwede po bang ipa-takeout ito?",
+      "file": "39.wav",
+      "sha256": "c528700f40e606a06adab29962e8ac83c75581dd05484a746f94e44379844592",
+      "seed": 42
+    },
+    {
+      "id": "40",
+      "tagalog": "Pwede po bang humingi ng kape?",
+      "file": "40.wav",
+      "sha256": "526187660899ae3e2edde9e12c245b039fea026b222fa5c71775a88a210d3a83",
+      "seed": 42
+    },
+    {
+      "id": "41",
+      "tagalog": "Pwede po bang walang yelo ito?",
+      "file": "41.wav",
+      "sha256": "1947800edd40560f6b502eae500bb696cfc2557dcaa64a2c9a721b93e0f40a19",
+      "seed": 42
+    },
+    {
+      "id": "42",
+      "tagalog": "Ano-ano po ang mga sangkap nito?",
+      "file": "42.wav",
+      "sha256": "943902cc03c761522f00d8347cf18fa87dec2ed9857774b52690c390a8387ee6",
+      "seed": 42
+    },
+    {
+      "id": "55",
+      "tagalog": "May almusal po ba kayo?",
+      "file": "55.wav",
+      "sha256": "3315b1b1ef1aa856703f5cdeda4ca72c63d69ecec998edde2ca2c43e9642e48a",
+      "seed": 42
+    },
+    {
+      "id": "56",
+      "tagalog": "May mesa po ba para sa dalawang tao?",
+      "file": "56.wav",
+      "sha256": "ee16e17a15ebfdc7d317454c6eab76bd6e4485d55bfd754f6c3b2ecb9deccc73",
+      "seed": 42
+    },
+    {
+      "id": "12",
+      "tagalog": "Magkano po ito?",
+      "file": "12.wav",
+      "sha256": "e086815eb5949301e6520c1f243411c6dab213ed046c12f49656f1ade23154cf",
+      "seed": 42
+    },
+    {
+      "id": "26",
+      "tagalog": "Pwede po bang magbayad gamit ang card?",
+      "file": "26.wav",
+      "sha256": "4b8dca0aaed3a881287dc22629d133717d9c11d6569018b736c8d6cb1bb020cc",
+      "seed": 42
+    },
+    {
+      "id": "27",
+      "tagalog": "Anong oras po ito nagbubukas?",
+      "file": "27.wav",
+      "sha256": "5e2e909bde25f1386c3993dcff782123e072d02923b894172da0e141a98fbf56",
+      "seed": 42
+    },
+    {
+      "id": "28",
+      "tagalog": "Anong oras po ito nagsasara?",
+      "file": "28.wav",
+      "sha256": "42b214a8ef14a9fb12c9cc073185e9f7fcef1f295c830790282c0c6fcb7e8722",
+      "seed": 42
+    },
+    {
+      "id": "43",
+      "tagalog": "Cash lang po ba ang tinatanggap ninyo?",
+      "file": "43.wav",
+      "sha256": "c22d4c54da0c0cac95491f28247e6ea462f61f505a7a5cfc15a866725dd3a4d2",
+      "seed": 42
+    },
+    {
+      "id": "44",
+      "tagalog": "Pwede po bang humingi ng diskwento?",
+      "file": "44.wav",
+      "sha256": "58c85a008a52c7ebdb81d161014c832b4833e636a8ecea5874c99a72e997e3f0",
+      "seed": 42
+    },
+    {
+      "id": "45",
+      "tagalog": "May iba po ba kayong sukat?",
+      "file": "45.wav",
+      "sha256": "4fdc199b35c3ca8650d2359800cca233e95444346d67235f467c9f50f399abc2",
+      "seed": 42
+    },
+    {
+      "id": "46",
+      "tagalog": "Pwede ko po bang sukatin ito?",
+      "file": "46.wav",
+      "sha256": "e2c9c949068839b83bb55a43482f3bce9db10c18967575de3e323c1dc888cd2d",
+      "seed": 42
+    },
+    {
+      "id": "47",
+      "tagalog": "Pwede po bang humingi ng resibo?",
+      "file": "47.wav",
+      "seed": 43,
+      "sha256": "4d112c24560434e55bd31271105312e6a19c8bc12d4124d52f2d37dd5b6ca78d"
+    },
+    {
+      "id": "48",
+      "tagalog": "May iba po ba kayong kulay?",
+      "file": "48.wav",
+      "sha256": "138fdf57d0adffdc8bedaa30c1f61a6a4749cc2765caafbf11755ce65b8a2eae",
+      "seed": 42
+    },
+    {
+      "id": "57",
+      "tagalog": "Pwede ko po bang ibalik ito?",
+      "file": "57.wav",
+      "sha256": "d290e6aaa30b8716905685b9c8bd9216250cdc9eb0454a1a5039e84c61d41dea",
+      "seed": 42
+    },
+    {
+      "id": "58",
+      "tagalog": "Pwede po bang humingi ng supot?",
+      "file": "58.wav",
+      "sha256": "c81cb65e06b9a05af8d33acd881d2679b311f3c3cd347940293d83087628a915",
+      "seed": 42
+    },
+    {
+      "id": "06",
+      "tagalog": "Paano ko po ito gagawin?",
+      "file": "06.wav",
+      "sha256": "6674a816cbaa03650113925a6e1608d56c250a4a7a555f136e96cae32aa3a68f",
+      "seed": 42
+    },
+    {
+      "id": "07",
+      "tagalog": "Pwede po ba ninyo akong tulungan?",
+      "file": "07.wav",
+      "sha256": "ef97c2db3c62c6765887d54aa49e4693b2354dc45ef86cee0f6b6dece16f344d",
+      "seed": 42
+    },
+    {
+      "id": "08",
+      "tagalog": "Nagsasalita po ba kayo ng Ingles?",
+      "file": "08.wav",
+      "sha256": "5fe5fdd862cf4e3de3a3d520b9964d00ed8037ddc11d84c29692307f8c57d3fe",
+      "seed": 42
+    },
+    {
+      "id": "09",
+      "tagalog": "Pwede po bang ulitin ninyo iyon?",
+      "file": "09.wav",
+      "sha256": "7444a3c73a900b7a1fdae030a76ce667db42e8a17621878324b7be0ebd05fe3f",
+      "seed": 42
+    },
+    {
+      "id": "10",
+      "tagalog": "Pwede po bang bagalan ninyo ang pagsasalita?",
+      "file": "10.wav",
+      "sha256": "78f971eb48934dd0d76200b35146a3b4a1555a50cdd9c8a5f047a1c27a77103d",
+      "seed": 42
+    },
+    {
+      "id": "11",
+      "tagalog": "Ano po ang ibig sabihin nito?",
+      "file": "11.wav",
+      "sha256": "d510f73c5dafbbd925e01550c62333dc4ac9b1421dbda6ac0b86c669bb587a83",
+      "seed": 42
+    },
+    {
+      "id": "29",
+      "tagalog": "Nasaan po ang pinakamalapit na botika?",
+      "file": "29.wav",
+      "sha256": "6b6d3f8b53a5eadf04cb6c967a63056a0a88ca8e595afb2d3ec3384732ccc097",
+      "seed": 42
+    },
+    {
+      "id": "30",
+      "tagalog": "Saan po ako makakahanap ng doktor?",
+      "file": "30.wav",
+      "sha256": "f9202a5b21bf40756b837536a1a1e9869c131f00a7cb894d13ad763385ea177e",
+      "seed": 42
+    },
+    {
+      "id": "49",
+      "tagalog": "Nasaan po ang pinakamalapit na ospital?",
+      "file": "49.wav",
+      "sha256": "1b792bf71642b26eae09557e2e5f15617b3b7e91bd6acd69d4b3a05d37e6c804",
+      "seed": 42
+    },
+    {
+      "id": "50",
+      "tagalog": "Pwede po ba ninyong tawagan ang pulis?",
+      "file": "50.wav",
+      "sha256": "fcb4a341e499165af2c96daa79f61c5e98393ad96e73eb2a2041d48ff9a11dc1",
+      "seed": 42
+    },
+    {
+      "id": "59",
+      "tagalog": "Pwede po ba ninyo akong tulungang hanapin ang cellphone ko?",
+      "file": "59.wav",
+      "sha256": "eec1ee028d4a888b6dbb2238c889f01ab7fe687469ca2d115899e44c8265cbe7",
+      "seed": 42
+    },
+    {
+      "id": "60",
+      "tagalog": "Pwede po ba ninyong tawagan ang ambulansya?",
+      "file": "60.wav",
+      "sha256": "3653dd5449ac9fc17ff590222c5de0aba7158d3d4e411a55629c1adc70328b33",
+      "seed": 42
+    }
+  ]
+}

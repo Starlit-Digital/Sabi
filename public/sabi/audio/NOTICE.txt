@@ -1,0 +1,13 @@
+Sabi synthesized audio
+Copyright (c) 2026 Starlight Digital
+
+Generated with VoxCPM2, developed by the OpenBMB VoxCPM team.
+Original model: https://huggingface.co/openbmb/VoxCPM2
+Original project: https://github.com/OpenBMB/VoxCPM
+MLX conversion: https://huggingface.co/mlx-community/VoxCPM2-4bit
+Model license: Apache License 2.0
+https://www.apache.org/licenses/LICENSE-2.0
+
+For the specific model revision and file hashes, see provenance.json.
+For permission to reuse the Sabi recordings, see AUDIO-PERMISSION.txt.
+The speech is synthetic and was generated without a reference recording.

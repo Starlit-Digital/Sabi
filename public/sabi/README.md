@@ -1,6 +1,6 @@
 # Sabi
 
-A standalone phraseboard at https://sltd.ca/sabi/. The 60 beginner travel questions are recorded with provisional synthetic Filipino speech. Review translation, pronunciation and recording rights before public promotion.
+A standalone phraseboard at https://sltd.ca/sabi/. The 60 beginner travel questions are recorded with locally generated VoxCPM2 synthetic Filipino speech. See the repository audio permission statement and provenance file. Translation and pronunciation should receive fluent-speaker review.
 
 ## Acceptance: offline question edition
 
@@ -14,6 +14,6 @@ The question source is questions.json, including five groups and short labels. W
 
 Local preview: from the repository root, run `php -S 127.0.0.1:8731 -t public` and open http://127.0.0.1:8731/sabi/. Test offline via browser developer tools after the readiness message appears.
 
-For an updated question release, regenerate the versioned offline page with `php public/sabi/index.php > public/sabi/app-v6.html` (change the version for the next release). The service worker downloads this versioned document before activating, so an existing installation cannot accidentally cache a previous release's page during an update.
+For an updated question release, regenerate the versioned offline page with `php public/sabi/index.php > public/sabi/app-v7.html` (change the version for the next release), then copy it to index.html for static hosting. The service worker downloads this versioned document before activating, so an existing installation cannot accidentally cache a previous release's page during an update.
 
 Group headings appear as narrow vertical strips on the left of each three-column grid.
