@@ -1,0 +1,422 @@
+[
+  {
+    "id": "01",
+    "english": "Where is the washroom?",
+    "tagalog": "Nasaan po ang banyo?",
+    "group": "Directions",
+    "label": "Washroom"
+  },
+  {
+    "id": "02",
+    "english": "Where is the nearest restaurant?",
+    "tagalog": "Nasaan po ang pinakamalapit na restawran?",
+    "group": "Directions",
+    "label": "Restaurant"
+  },
+  {
+    "id": "04",
+    "english": "Where is this place?",
+    "tagalog": "Nasaan po ang lugar na ito?",
+    "group": "Directions",
+    "label": "This place"
+  },
+  {
+    "id": "05",
+    "english": "How do I get there?",
+    "tagalog": "Paano po ako makakapunta roon?",
+    "group": "Directions",
+    "label": "Get there"
+  },
+  {
+    "id": "16",
+    "english": "Where is the nearest ATM?",
+    "tagalog": "Nasaan po ang pinakamalapit na ATM?",
+    "group": "Directions",
+    "label": "ATM"
+  },
+  {
+    "id": "17",
+    "english": "How far is it?",
+    "tagalog": "Gaano po ito kalayo?",
+    "group": "Directions",
+    "label": "Distance"
+  },
+  {
+    "id": "18",
+    "english": "Which way should I go?",
+    "tagalog": "Saan po ako dapat dumaan?",
+    "group": "Directions",
+    "label": "Which way?"
+  },
+  {
+    "id": "19",
+    "english": "Can you show me on the map?",
+    "tagalog": "Pwede po ba ninyong ituro sa akin sa mapa?",
+    "group": "Directions",
+    "label": "Map"
+  },
+  {
+    "id": "31",
+    "english": "Where is the entrance?",
+    "tagalog": "Nasaan po ang pasukan?",
+    "group": "Directions",
+    "label": "Entrance"
+  },
+  {
+    "id": "32",
+    "english": "Where is the nearest hotel?",
+    "tagalog": "Nasaan po ang pinakamalapit na hotel?",
+    "group": "Directions",
+    "label": "Hotel"
+  },
+  {
+    "id": "51",
+    "group": "Directions",
+    "label": "Exit",
+    "english": "Where is the exit?",
+    "tagalog": "Nasaan po ang labasan?"
+  },
+  {
+    "id": "52",
+    "group": "Directions",
+    "label": "Landmark",
+    "english": "What landmark is nearby?",
+    "tagalog": "Ano po ang malapit na palatandaan?"
+  },
+  {
+    "id": "03",
+    "english": "Where can I get a taxi?",
+    "tagalog": "Saan po ako makakakuha ng taksi?",
+    "group": "Transport",
+    "label": "Taxi"
+  },
+  {
+    "id": "13",
+    "english": "How much is the fare?",
+    "tagalog": "Magkano po ang pamasahe?",
+    "group": "Transport",
+    "label": "Fare"
+  },
+  {
+    "id": "14",
+    "english": "Is this seat available?",
+    "tagalog": "Bakante po ba ang upuang ito?",
+    "group": "Transport",
+    "label": "Empty seat?"
+  },
+  {
+    "id": "15",
+    "english": "Where is the bus stop?",
+    "tagalog": "Nasaan po ang hintayan ng bus?",
+    "group": "Transport",
+    "label": "Bus stop"
+  },
+  {
+    "id": "20",
+    "english": "Can you stop here?",
+    "tagalog": "Pwede po bang huminto dito?",
+    "group": "Transport",
+    "label": "Stop here"
+  },
+  {
+    "id": "33",
+    "english": "How do I get to the airport?",
+    "tagalog": "Paano po ako makakapunta sa paliparan?",
+    "group": "Transport",
+    "label": "Airport"
+  },
+  {
+    "id": "34",
+    "english": "Where is the terminal?",
+    "tagalog": "Nasaan po ang terminal?",
+    "group": "Transport",
+    "label": "Terminal"
+  },
+  {
+    "id": "35",
+    "english": "When does the next bus leave?",
+    "tagalog": "Kailan po aalis ang susunod na bus?",
+    "group": "Transport",
+    "label": "Next bus"
+  },
+  {
+    "id": "36",
+    "english": "Does this go to my destination?",
+    "tagalog": "Dadaan po ba ito sa pupuntahan ko?",
+    "group": "Transport",
+    "label": "Destination"
+  },
+  {
+    "id": "37",
+    "english": "How long will the trip take?",
+    "tagalog": "Gaano po katagal ang biyahe?",
+    "group": "Transport",
+    "label": "Travel time"
+  },
+  {
+    "id": "53",
+    "group": "Transport",
+    "label": "Train station",
+    "english": "Where is the train station?",
+    "tagalog": "Nasaan po ang istasyon ng tren?"
+  },
+  {
+    "id": "54",
+    "group": "Transport",
+    "label": "Tickets",
+    "english": "Where can I buy a ticket?",
+    "tagalog": "Saan po ako makakabili ng tiket?"
+  },
+  {
+    "id": "21",
+    "english": "What do you recommend?",
+    "tagalog": "Ano po ang mairerekomenda ninyo?",
+    "group": "Food & Drink",
+    "label": "Recommend"
+  },
+  {
+    "id": "22",
+    "english": "Can I see the menu?",
+    "tagalog": "Pwede ko po bang makita ang menu?",
+    "group": "Food & Drink",
+    "label": "Menu"
+  },
+  {
+    "id": "23",
+    "english": "Is this spicy?",
+    "tagalog": "Maanghang po ba ito?",
+    "group": "Food & Drink",
+    "label": "Spicy?"
+  },
+  {
+    "id": "24",
+    "english": "Can I have some water?",
+    "tagalog": "Pwede po bang humingi ng tubig?",
+    "group": "Food & Drink",
+    "label": "Water"
+  },
+  {
+    "id": "25",
+    "english": "Can I have the bill?",
+    "tagalog": "Pwede po bang humingi ng bill?",
+    "group": "Food & Drink",
+    "label": "Bill"
+  },
+  {
+    "id": "38",
+    "english": "Do you have vegetarian food?",
+    "tagalog": "May pagkain po ba kayo na walang karne o isda?",
+    "group": "Food & Drink",
+    "label": "Vegetarian"
+  },
+  {
+    "id": "39",
+    "english": "Can I order this to take away?",
+    "tagalog": "Pwede po bang ipa-takeout ito?",
+    "group": "Food & Drink",
+    "label": "Takeout"
+  },
+  {
+    "id": "40",
+    "english": "Can I have a coffee?",
+    "tagalog": "Pwede po bang humingi ng kape?",
+    "group": "Food & Drink",
+    "label": "Coffee"
+  },
+  {
+    "id": "41",
+    "english": "Can I have this without ice?",
+    "tagalog": "Pwede po bang walang yelo ito?",
+    "group": "Food & Drink",
+    "label": "No ice"
+  },
+  {
+    "id": "42",
+    "english": "What are the ingredients?",
+    "tagalog": "Ano-ano po ang mga sangkap nito?",
+    "group": "Food & Drink",
+    "label": "Ingredients"
+  },
+  {
+    "id": "55",
+    "group": "Food & Drink",
+    "label": "Breakfast",
+    "english": "Do you serve breakfast?",
+    "tagalog": "May almusal po ba kayo?"
+  },
+  {
+    "id": "56",
+    "group": "Food & Drink",
+    "label": "Table for two",
+    "english": "Is there a table for two?",
+    "tagalog": "May mesa po ba para sa dalawang tao?"
+  },
+  {
+    "id": "12",
+    "english": "How much is this?",
+    "tagalog": "Magkano po ito?",
+    "group": "Shopping",
+    "label": "Price"
+  },
+  {
+    "id": "26",
+    "english": "Can I pay by card?",
+    "tagalog": "Pwede po bang magbayad gamit ang card?",
+    "group": "Shopping",
+    "label": "Card payment"
+  },
+  {
+    "id": "27",
+    "english": "What time does it open?",
+    "tagalog": "Anong oras po ito nagbubukas?",
+    "group": "Shopping",
+    "label": "Opening time"
+  },
+  {
+    "id": "28",
+    "english": "What time does it close?",
+    "tagalog": "Anong oras po ito nagsasara?",
+    "group": "Shopping",
+    "label": "Closing time"
+  },
+  {
+    "id": "43",
+    "english": "Do you only accept cash?",
+    "tagalog": "Cash lang po ba ang tinatanggap ninyo?",
+    "group": "Shopping",
+    "label": "Cash only?"
+  },
+  {
+    "id": "44",
+    "english": "Can I get a discount?",
+    "tagalog": "Pwede po bang humingi ng diskwento?",
+    "group": "Shopping",
+    "label": "Discount"
+  },
+  {
+    "id": "45",
+    "english": "Do you have another size?",
+    "tagalog": "May iba po ba kayong sukat?",
+    "group": "Shopping",
+    "label": "Other size"
+  },
+  {
+    "id": "46",
+    "english": "Can I try this on?",
+    "tagalog": "Pwede ko po bang sukatin ito?",
+    "group": "Shopping",
+    "label": "Try on"
+  },
+  {
+    "id": "47",
+    "english": "Can I have a receipt?",
+    "tagalog": "Pwede po bang humingi ng resibo?",
+    "group": "Shopping",
+    "label": "Receipt"
+  },
+  {
+    "id": "48",
+    "english": "Do you have another color?",
+    "tagalog": "May iba po ba kayong kulay?",
+    "group": "Shopping",
+    "label": "Other color"
+  },
+  {
+    "id": "57",
+    "group": "Shopping",
+    "label": "Return item",
+    "english": "Can I return this?",
+    "tagalog": "Pwede ko po bang ibalik ito?"
+  },
+  {
+    "id": "58",
+    "group": "Shopping",
+    "label": "Bag",
+    "english": "Can I have a bag?",
+    "tagalog": "Pwede po bang humingi ng supot?"
+  },
+  {
+    "id": "06",
+    "english": "How do I do this?",
+    "tagalog": "Paano ko po ito gagawin?",
+    "group": "Help & Health",
+    "label": "How to"
+  },
+  {
+    "id": "07",
+    "english": "Can you help me?",
+    "tagalog": "Pwede po ba ninyo akong tulungan?",
+    "group": "Help & Health",
+    "label": "Help"
+  },
+  {
+    "id": "08",
+    "english": "Do you speak English?",
+    "tagalog": "Nagsasalita po ba kayo ng Ingles?",
+    "group": "Help & Health",
+    "label": "English?"
+  },
+  {
+    "id": "09",
+    "english": "Can you say that again?",
+    "tagalog": "Pwede po bang ulitin ninyo iyon?",
+    "group": "Help & Health",
+    "label": "Repeat"
+  },
+  {
+    "id": "10",
+    "english": "Can you speak more slowly?",
+    "tagalog": "Pwede po bang bagalan ninyo ang pagsasalita?",
+    "group": "Help & Health",
+    "label": "Slower"
+  },
+  {
+    "id": "11",
+    "english": "What does this mean?",
+    "tagalog": "Ano po ang ibig sabihin nito?",
+    "group": "Help & Health",
+    "label": "Meaning"
+  },
+  {
+    "id": "29",
+    "english": "Where is the nearest pharmacy?",
+    "tagalog": "Nasaan po ang pinakamalapit na botika?",
+    "group": "Help & Health",
+    "label": "Pharmacy"
+  },
+  {
+    "id": "30",
+    "english": "Where can I find a doctor?",
+    "tagalog": "Saan po ako makakahanap ng doktor?",
+    "group": "Help & Health",
+    "label": "Doctor"
+  },
+  {
+    "id": "49",
+    "english": "Where is the nearest hospital?",
+    "tagalog": "Nasaan po ang pinakamalapit na ospital?",
+    "group": "Help & Health",
+    "label": "Hospital"
+  },
+  {
+    "id": "50",
+    "english": "Can you call the police?",
+    "tagalog": "Pwede po ba ninyong tawagan ang pulis?",
+    "group": "Help & Health",
+    "label": "Call police"
+  },
+  {
+    "id": "59",
+    "group": "Help & Health",
+    "label": "Lost phone",
+    "english": "Can you help me find my phone?",
+    "tagalog": "Pwede po ba ninyo akong tulungang hanapin ang cellphone ko?"
+  },
+  {
+    "id": "60",
+    "group": "Help & Health",
+    "label": "Ambulance",
+    "english": "Can you call an ambulance?",
+    "tagalog": "Pwede po ba ninyong tawagan ang ambulansya?"
+  }
+]
